@@ -1,0 +1,51 @@
+name: "🎄 New / updated holiday deal"
+description: Report a Christmas / New Year 2026–27 cybersecurity deal (no Black Friday deals)
+title: "[Deal] <Vendor> – <discount>"
+labels: ["new-deal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This list is **Christmas, holiday and New Year only**. Black Friday / Cyber Monday deals go to
+        [infosec-cert-black-friday-2026](https://github.com/v3nomtech/infosec-cert-black-friday-2026).
+  - type: input
+    id: vendor
+    attributes: { label: Vendor, placeholder: "Hack The Box" }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [certification, training, labs, tools, hardware, books, free]
+    validations: { required: true }
+  - type: input
+    id: offer
+    attributes: { label: What is discounted?, placeholder: "HTB Academy Silver annual plan" }
+    validations: { required: true }
+  - type: input
+    id: discount
+    attributes: { label: Discount / price, placeholder: "25% off" }
+    validations: { required: true }
+  - type: input
+    id: code
+    attributes: { label: Coupon code (leave blank if auto-applied) }
+  - type: input
+    id: dates
+    attributes: { label: Start – end date, placeholder: "2026-12-15 → 2027-01-05" }
+  - type: input
+    id: url
+    attributes: { label: Official vendor URL (no affiliate links), placeholder: "https://..." }
+    validations: { required: true }
+  - type: input
+    id: proof
+    attributes: { label: Source / proof (announcement, tweet, email, screenshot link) }
+  - type: textarea
+    id: notes
+    attributes: { label: Notes (exclusions, regions, stacking rules) }
+  - type: checkboxes
+    id: not-bf
+    attributes:
+      label: Scope
+      options:
+        - label: This is a Christmas / holiday / New Year offer, not a Black Friday or Cyber Monday one.
+          required: true
