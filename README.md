@@ -24,9 +24,17 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**23 live** · **0 upcoming** · **13 not announced yet** · 1 expired — _statuses auto-refreshed Dec 20, 2026_
+**24 live** · **0 upcoming** · **13 not announced yet** · 1 expired — _statuses auto-refreshed Dec 20, 2026_
 
 > 🎄 5 days to Christmas · 🎆 12 days to New Year
+
+## ⭐ Featured deals
+
+> Hand-picked by the maintainer: the best value right now.
+
+| Vendor | Deal |
+|---|---|
+| <a href="https://genaisecuritylab.com/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/genai-security-lab-dark.png"><img src="assets/logos/genai-security-lab.png" alt="GenAI Security Lab" width="140"></picture></a><br>**[GenAI Security Lab](https://genaisecuritylab.com/pricing)**<br><sub>GSCP, GSCE</sub> | Hands-on AI security training: 200+ labs on LLM, MCP and agentic AI security<br>🔥 40% OFF yearly + 4-Month Pass · no code needed |
 
 ### ⏰ Ending next
 
@@ -47,6 +55,7 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
+| ✅ Live | **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications<br><sub>GSCP, GSCE</sub><br><sub>ℹ️ No code needed. Launch prices end Dec 31; plan prices are standing.</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 | _auto_ | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[Hack The Box Academy](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions)** | Silver Annual and Gold Annual Academy subscriptions<br><sub>CPTS, CBBH, CDSA, CWEE, CAPE</sub><br><sub>ℹ️ Year-end offer posted on HTB Academy news on Dec 2, 2026 ("Don't wait until 2027"). Enter the code at checkout. Valid until Dec 31, 20:00 UTC. HTB says some users may get it for longer. Smaller than last December's 25%.</sub> | 10% off annual plans | `ACAD10OFF2026` | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[TryHackMe](https://tryhackme.com/pricing)** | Premium annual plan during Advent of Cyber 2026<br><sub>ℹ️ Reported from search results for the pricing page, plus daily codes given out in Advent of Cyber videos (e.g. DAY14, DAY18), also 30% off. TryHackMe blocks automated checks, so we couldn't confirm the code or the end date. Annual billing only. The 40% Cyber Weekend sale (ended Dec 1) is excluded.</sub> | 30% off Premium annual (reported) | `AOC2026` | Dec 31, 2026 | ⚠️ unconfirmed |
 
